@@ -2,7 +2,6 @@ Hello! 👋 I’m Akanji Israel
 
 I’m a passionate Front-End Developer who loves building responsive and interactive web interfaces. I enjoy learning new technologies and creating seamless user experiences that make the web more engaging.
 
----
 
 🌟 Skills
 
